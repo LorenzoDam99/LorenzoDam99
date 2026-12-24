@@ -10,7 +10,7 @@ Nothing to install, and your files never leave your device.
 
 | Project | What it does | |
 |---|---|---|
-| [DataViz Studio](https://github.com/LorenzoDam99/dataviz-studio) | Turns an Excel or CSV file into a dashboard of interactive charts | [Demo](https://lorenzodam99.github.io/dataviz-studio/) |
+| [DataViz Studio](https://github.com/LorenzoDam99/Dataviz-Studio) | Turns an Excel or CSV file into a dashboard of interactive charts | [Demo](https://lorenzodam99.github.io/Dataviz-Studio/) |
 | [PDF Editor](https://github.com/LorenzoDam99/pdf-editor) | Adds text, images and shapes to a PDF, crops pages and combines files | [Demo](https://lorenzodam99.github.io/pdf-editor/) |
 | [Image Editor](https://github.com/LorenzoDam99/image-editor) | Creates photo collages and converts images to PNG, JPG or WEBP | [Demo](https://lorenzodam99.github.io/image-editor/) |
 
